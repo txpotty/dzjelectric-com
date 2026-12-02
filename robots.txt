@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dzjelectric.com/sitemap.xml
